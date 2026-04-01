@@ -33,7 +33,7 @@ The dataset was sourced from Kaggle and contains self-reported information on me
 
 ---
 
-## 🛠️ Tools & Technologies
+## 🛠️ Tools Used
 - **Python**
 - **pandas** – data cleaning and manipulation
 - **NumPy** – numerical operations
