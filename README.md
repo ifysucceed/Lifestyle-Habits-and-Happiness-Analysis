@@ -93,13 +93,3 @@ This project demonstrates how data handling and visualisation techniques can be 
 
 ---
 
-## 🚀 How to Run the Project
-1. Clone the repository:
-```bash
-git clone https://github.com/your-username/your-repo-name.git
-
-2. Install dependencies:
-pip install pandas numpy matplotlib seaborn
-
-3. Run the script or notebook:
-jupyter notebook Lifestyle_Habits_&_Happiness_Analysis.ipynb
