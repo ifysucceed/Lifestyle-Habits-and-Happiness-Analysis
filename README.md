@@ -93,3 +93,38 @@ This project demonstrates how data handling and visualisation techniques can be 
 
 ---
 
+
+## Repository Structure
+
+```text
+Lifestyle-Habits-and-Happiness-Analysis/
+│
+├── data/
+│   └── Mental_Health_Lifestyle_Dataset.csv      # Dataset used for the analysis
+│
+├── plots/
+│   ├── figure1_happiness_distribution.png       # Distribution of happiness scores
+│   ├── figure2_sleep_vs_happiness.png           # Relationship between sleep hours and happiness
+│   └── figure3_avg_happiness_vs_Exercise_Level.png
+│                                               # Average happiness by exercise level
+│
+├── .gitignore                                  # Files and folders ignored by Git
+├── Lifestyle_Habits_&_Happiness_Analysis.ipynb # Jupyter Notebook containing the complete data analysis
+├── Lifestyle_Habits_&_Happiness_Analysis.pdf   # Final project report
+├── README.md                                   # Project documentation
+└── requirements.txt                            # Python package dependencies
+```
+
+---
+
+### Directory Description
+
+| File/Folder | Description |
+|-------------|-------------|
+| **data/** | Contains the dataset used throughout the analysis. |
+| **plots/** | Holds all figures generated during the exploratory data analysis and visualization. |
+| **.gitignore** | Specifies files and folders that Git should ignore. |
+| **Lifestyle_Habits_&_Happiness_Analysis.ipynb** | Jupyter Notebook containing the complete data cleaning, exploratory data analysis (EDA), visualization, statistical analysis, and code used in this project. |
+| **Lifestyle_Habits_&_Happiness_Analysis.pdf** | Final written report summarizing findings, visualizations, and conclusions. |
+| **README.md** | Provides project overview, setup instructions, repository structure, and usage information. |
+| **requirements.txt** | Lists all Python libraries required to reproduce the analysis. |
